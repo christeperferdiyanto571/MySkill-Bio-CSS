@@ -1,148 +1,277 @@
+/* ===== CSS RESET & VARIABLES ===== */
+:root {
+    --bg-color: #0f172a;
+    --card-bg: #1e293b;
+    --card-border: #334155;
+    --text-main: #f8fafc;
+    --text-muted: #94a3b8;
+    
+    --primary: #3b82f6;
+    --primary-hover: #2563eb;
+    --secondary: #64748b;
+    --secondary-hover: #475569;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
 
 body {
-    background-color: white;
-    padding: 0;
+    background-color: var(--card-bg);
+    font-family: 'Outfit', sans-serif;
+    color: var(--text-main);
+    line-height: 1.6;
+    min-height: 100vh;
     margin: 0;
-    font-family: "Roboto Slab", serif;
-  }
-  header {
-    background: rgb(131, 58, 180);
-    background: linear-gradient(
-      90deg,
-      rgba(131, 58, 180, 1) 0%,
-      rgba(253, 29, 29, 1) 50%,
-      rgba(252, 176, 69, 1) 100%
-    );
-    padding: 20px;
-  }
-  .headerContainer {
-    display: flex;
-    max-width: 900px;
-    margin: 0 auto;
-  }
-  .contentHolder {
-    max-width: 900px;
-    margin: 0 auto;
-  }
+    padding: 0;
+}
 
-  .imgProfile {
-    width: 200px;
-    height: 200px;
-    border: 5px solid white;
-    border-radius: 100%;
-    box-shadow: 5px 5px 10px 2px rgba(84, 43, 111, 0.485);
-    transition: all;
-    transition-duration: 1s;
-  }
-  .imgProfile:hover {
-    margin-left: -10px;
-  }
-  .holderImgProfile {
-    flex: 1;
-    text-align: center;
-  }
-  .holderDetailProfile {
-    flex: 2;
-  }
-  .nameProfile {
-    font-size: 48px;
-    color: white;
-    font-weight: 600;
-  }
-  .titleProfile {
-    color: white;
-    font-size: 36px;
-  }
-  .button {
-    border: none;
-    padding: 10px 20px;
-    margin: 10px 10px 0 0;
-    font-family: "Roboto Slab", serif;
-    border-radius: 40px;
-    font-size: 20px;
-    font-weight: 600;
-    transition: all;
-    transition-duration: 1s;
-  }
-  .button.download {
-    background-color: #e6e9ed;
-    color: rgb(43, 43, 43);
-    cursor: pointer;
-  }
-  .button.hire {
-    background-color: #37bc9b;
-    color: white;
-    cursor: pointer;
-  }
-  .button:hover {
-    transform: scale(1.1);
-  }
-  .barContainer {
+/* ===== MAIN CONTAINER ===== */
+.container {
     width: 100%;
-    height: 20px;
-    border-radius: 20px;
-    background-color: rgb(235, 233, 233);
-    position: relative;
-  }
-  .barFilling {
-    position: absolute;
-
-    height: 20px;
-    border-radius: 20px;
-    transition: all;
-    transition-duration: 1s;
-  }
-  .green {
-    background-color: rgb(30, 195, 181);
-    width: 80%;
-  }
-  .orange {
-    background-color: rgb(245, 173, 113);
-    width: 75%;
-  }
-  .purple {
-    background-color: rgb(245, 113, 225);
-    width: 65%;
-  }
-  .subContent {
-    font-size: 18px;
-    font-weight: 500;
-    color: rgb(53, 53, 53);
-  }
-  h3 {
-    font-weight: 600;
-  }
-  .skillBar {
-    display: block;
-    margin: 10px 0;
-  }
-  ul.workEx li {
-    font-size: 20px;
-    padding: 10px 0;
-  }
-  ul.workEx li:first-child {
-    padding-top: 0;
-  }
-  span strong {
-    color: #1eb574;
-  }
-  .subWorkEx {
-    font-size: 16px;
-    color: rgb(66, 66, 66);
-    font-weight: 400;
-  }
-  footer {
-    background-color: rgb(76, 75, 75);
-    text-align: center;
-  }
-
-  .footerHolder {
     max-width: 900px;
     margin: 0 auto;
-    padding: 30px;
-  }
-  .footerName {
+}
+
+.main-panel {
+    background-color: transparent;
+    border: none;
+    border-radius: 0;
+    padding: 80px 30px;
+    box-shadow: none;
+}
+
+/* ===== HEADER ===== */
+header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.profile-img-wrapper {
+    width: 140px;
+    height: 140px;
+    margin: 0 auto 20px;
+}
+
+.profile-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid var(--card-border);
+    transition: transform 0.3s ease;
+}
+
+.profile-img-wrapper:hover .profile-img {
+    transform: scale(1.05);
+}
+
+.name {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: var(--text-main);
+}
+
+.title {
+    font-size: 16px;
+    color: var(--primary);
+    font-weight: 500;
+    letter-spacing: 1px;
+    margin-bottom: 24px;
+}
+
+/* ===== SOCIAL LINKS ===== */
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 30px;
+}
+
+.social-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    border-radius: 12px;
+    background: #0f172a;
+    color: var(--text-muted);
     font-size: 20px;
-    font-weight: 400;
-    color: white;
-  }
+    text-decoration: none;
+    border: 1px solid var(--card-border);
+    transition: all 0.2s ease;
+}
+
+.social-icon:hover {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+    transform: translateY(-3px);
+}
+
+/* ===== BUTTONS ===== */
+.action-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+}
+
+.btn {
+    padding: 10px 24px;
+    border-radius: 8px;
+    border: none;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.2s ease;
+}
+
+.btn-primary {
+    background: var(--primary);
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background: var(--primary-hover);
+}
+
+.btn-secondary {
+    background: transparent;
+    color: var(--text-main);
+    border: 1px solid var(--card-border);
+}
+
+.btn-secondary:hover {
+    background: var(--card-border);
+}
+
+/* ===== MAIN CONTENT SECTIONS ===== */
+section {
+    margin-bottom: 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--card-border);
+}
+
+section h2 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--text-main);
+}
+
+section h2 i {
+    color: var(--primary);
+}
+
+.about-section p {
+    color: var(--text-muted);
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* ===== SKILLS ===== */
+.skill-item {
+    margin-bottom: 16px;
+}
+
+.skill-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-muted);
+}
+
+.progress-bar-container {
+    width: 100%;
+    height: 8px;
+    background: #0f172a;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    border-radius: 4px;
+    background: var(--primary);
+}
+
+.fill-html { width: 90%; }
+.fill-js { width: 85%; }
+.fill-ui { width: 75%; }
+
+/* ===== EXPERIENCE CARDS ===== */
+.experience-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+}
+
+.experience-card {
+    background: #0f172a;
+    border: 1px solid var(--card-border);
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.card-icon {
+    font-size: 24px;
+    color: var(--primary);
+    margin-bottom: 12px;
+}
+
+.experience-card h3 {
+    font-size: 16px;
+    margin-bottom: 4px;
+    color: var(--text-main);
+}
+
+.experience-card h4 {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.experience-card p {
+    font-size: 13px;
+    color: var(--text-muted);
+    line-height: 1.5;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid var(--card-border);
+    color: var(--text-muted);
+    font-size: 13px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 600px) {
+    .main-panel {
+        padding: 30px 20px;
+    }
+    .name {
+        font-size: 24px;
+    }
+    .action-buttons {
+        flex-direction: column;
+    }
+    .experience-grid {
+        grid-template-columns: 1fr;
+    }
+}

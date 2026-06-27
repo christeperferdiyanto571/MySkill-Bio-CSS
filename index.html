@@ -1,101 +1,113 @@
-<html>
-  <head>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100;300;400;600&display=swap"
-    />
-	 <link rel="stylesheet" href="style.css">
-  </head>
-  <header>
-    <div class="headerContainer">
-      <div class="holderImgProfile">
-        <img
-          class="imgProfile"
-          src="IMG_1250"
-        />
-      </div>
-      <div class="holderDetailProfile">
-        <div class="nameProfile">Devrin Anggun Saputri</div>
-        <div class="titleProfile">UI/UX Design</div>
-        <div>
-          <button class="button download">Download CV</button>
-          <button class="button hire">Me</button>
-        </div>
-      </div>
-    </div>
-  </header>
-  <body>
-    <div class="contentHolder">
-      <div>
-        <h1>About me</h1>
-        <div class="subContent">
-          Saya Devrin. Mahasiswa S1 Rekayasa Perangkat Lunak, Semester 4 di Institut Teknologi Telkom Purwokerto.
-          Saya berminat di bidang UI/UX Design dan Membuat Dokumen perancangan website.
-          Saya suka menari dan suka berbaur, selain itu saya juga sangat ramah kepada semua orang.
-        </div>
-      </div>
-      <div>
-        <h1>Professional Skill</h1>
-        <div class="skillBar">
-          <h3>HTML</h3>
-          <div class="barContainer">
-            <div class="barFilling green"></div>
-          </div>
-        </div>
-        <div class="skillBar">
-          <h3>CSS</h3>
-          <div class="barContainer">
-            <div class="barFilling orange"></div>
-          </div>
-        </div>
-        <div class="skillBar">
-          <h3>Javascript</h3>
-          <div class="barContainer">
-            <div class="barFilling purple"></div>
-          </div>
-        </div>
-      </div>
-      <div>
-        <h1>Experience</h1>
-        <ul class="workEx">
-          <li>
-            <div>
-              <span
-                >Himpunan Mahasiswa Software Engineering<strong> Eksternal & Sosial</strong></span
-              >
-              <br />
-              <span class="subWorkEx"
-                >Melaksanakan kegiatan luar kampus dan menjalin komunikasi dengan pihak luar.</span
-              >
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chris Teper Ferdiyanto - Portfolio Bio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="container main-panel">
+        <header>
+            <div class="profile-img-wrapper">
+                <img src="foto.jpeg" alt="Chris Teper Ferdiyanto" class="profile-img">
             </div>
-          </li>
-          <li>
-            <div>
-              <span
-                >UKM SENI TEMANI <strong>Divisi Tari Tradisional</strong></span
-              >
-              <br />
-              <span class="subWorkEx"
-                >Latihan rutin dan menghadiri acara kampus.</span>
+            
+            <h1 class="name">Chris Teper Ferdiyanto</h1>
+            <p class="title">Fullstack Web Developer</p>
+            
+            <div class="social-links">
+                <a href="https://github.com/christeperferdiyanto571" class="social-icon" target="_blank"><i class="fa-brands fa-github"></i></a>
+                <a href="#" class="social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
             </div>
-          </li>
-          <li>
-            <div>
-              <span
-                >Kepanitiaan dan Organisasi Dalam Kampus<strong> HMSE dan organisasi lain</strong></span>
-              <br />
-              <span class="subWorkEx"
-                >Mengikuti berbagai kegiatan kampus, salah satunya kepanitiaan dan organisasi.<span>
+
+            <div class="action-buttons">
+                <button class="btn btn-primary"><i class="fa-solid fa-download"></i> Download CV</button>
+                <button class="btn btn-secondary"><i class="fa-solid fa-envelope"></i> Hire Me</button>
             </div>
-          </li>
-        </ul>
-      </div>
+        </header>
+
+        <main>
+            <section class="about-section">
+                <h2><i class="fa-solid fa-user"></i> About Me</h2>
+                <p>
+                    Halo! Saya <strong>Chris Teper Ferdiyanto</strong>, seorang programmer yang bersemangat dalam mengembangkan aplikasi web modern dan memecahkan masalah melalui kode. Saya adalah mahasiswa Informatika di Universitas Ahmad Dahlan (Lulus 2026) dan alumni SMK Bunda Satria TKRO (2022). Saya menyukai tantangan baru di dunia teknologi!
+                </p>
+            </section>
+
+            <section class="skills-section">
+                <h2><i class="fa-solid fa-code"></i> Professional Skills</h2>
+                
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">HTML & CSS</span>
+                        <span class="skill-percentage">90%</span>
+                    </div>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar fill-html"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">JavaScript (React, Node.js)</span>
+                        <span class="skill-percentage">85%</span>
+                    </div>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar fill-js"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">UI/UX Design</span>
+                        <span class="skill-percentage">75%</span>
+                    </div>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar fill-ui"></div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="experience-section">
+                <h2><i class="fa-solid fa-briefcase"></i> Experience</h2>
+                <div class="experience-grid">
+                    <div class="experience-card">
+                        <div class="card-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                        <h3>Web Developer</h3>
+                        <h4>MySkill Id</h4>
+                        <p>Mengembangkan aplikasi web dan portofolio modern secara profesional.</p>
+                    </div>
+
+                    <div class="experience-card">
+                        <div class="card-icon"><i class="fa-brands fa-react"></i></div>
+                        <h3>Frontend Developer</h3>
+                        <h4>PT. Linimuda</h4>
+                        <p>Berkontribusi dalam pembuatan antarmuka (UI) web responsif dengan React.</p>
+                    </div>
+
+                    <div class="experience-card">
+                        <div class="card-icon"><i class="fa-solid fa-globe"></i></div>
+                        <h3>Web Programmer</h3>
+                        <h4>Freelance</h4>
+                        <p>Mengerjakan berbagai proyek pembuatan website dan integrasi sistem klien.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            <p>&copy; 2026 Chris Teper Ferdiyanto. Crafted with passion.</p>
+        </footer>
     </div>
-  </body>
-  <footer>
-    <div class="footerHolder">
-      <div class="footerName">&copy; 2024 Devrin Anggun Saputri</div>
-    </div>
-  </footer>
+</body>
 </html>
